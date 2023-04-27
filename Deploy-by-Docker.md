@@ -1,4 +1,3 @@
-## Deploy by Docker
 
 This Dockerfile uses the official `php:7.4-apache` image as the base image, and installs the necessary PHP extensions and dependencies required to run the file browser. It then copies the contents of the current directory to the `/var/www/html/` directory in the container, which is where the Apache web server looks for files to serve.
 
