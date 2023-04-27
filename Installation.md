@@ -1,1 +1,6 @@
-To use this file browser, you need to have PHP installed on your server. You can download the PHP files and copy them to your server's directory. Then, you can access the file browser by opening the `index.php` file in your web browser.
+To use the File Browser, you need to have a web server with PHP installed. You can either download the code from this GitHub repository or clone it using Git:
+
+```
+git clone https://github.com/SathiraSriSathsara/file-browser.git
+
+```
