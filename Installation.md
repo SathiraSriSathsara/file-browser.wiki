@@ -2,5 +2,4 @@ To use the File Browser, you need to have a web server with PHP installed. You c
 
 ```
 git clone https://github.com/SathiraSriSathsara/file-browser.git
-
 ```
